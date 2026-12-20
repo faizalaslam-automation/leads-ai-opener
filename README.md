@@ -15,4 +15,4 @@ python leads_ai.py
  ## Example output
  Sana : Hi Sana, I'm thrilled to help you bring your vision to life within your $5,000 budget!
   ## My Personal Comment
-  This is my first github project. I am learning AI-Automation and AI Agent Creation. 
+  This is my first GitHub project. I am learning AI-Automation and AI Agent Creation. 
