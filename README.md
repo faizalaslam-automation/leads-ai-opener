@@ -11,3 +11,6 @@ pip install requests python-dotenv
 2. Create a .env file and add your key: GEMINI_API_KEY=your-key-here
 3. Run the script:
 python leads_ai.py
+
+ ## Example output
+ Sana : Hi Sana, I'm thrilled to help you bring your vision to life within your $5,000 budget!
