@@ -26,6 +26,3 @@ python leads_ai.py
 
   ## My Personal Comment
   This is my first GitHub project. I am learning AI-Automation and AI Agent Creation. 
-
-  ## Added Code Blocks
-  Added code blocks to my README.
